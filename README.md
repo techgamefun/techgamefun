@@ -2,8 +2,7 @@
 **MERN Stack | Next.js | Full-Stack Developer**  
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=flat)](https://yourportfolio.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/yourprofile)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter)](https://twitter.com/yourhandle)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin)](https://in.linkedin.com/in/samparkerworld)
 
 ---
 
