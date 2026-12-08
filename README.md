@@ -24,14 +24,7 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws)
 
----
-
-### 🚀 **Featured Projects**  
-| Project | Description | Tech Stack |  
-|---------|-------------|------------|  
-| **[E-Commerce App](https://github.com/yourusername/ecommerce-mern)** | Full-stack e-commerce platform with payments | MERN, Stripe, Redux |  
-| **[Next.js Blog](https://github.com/yourusername/nextjs-blog)** | SEO-friendly blog with CMS | Next.js, Tailwind, GraphQL |  
-| **[Task Manager API](https://github.com/yourusername/task-manager-api)** | REST API for task management | Node.js, Express, JWT |  
+--- 
 
 ---
 
