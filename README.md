@@ -44,8 +44,7 @@
 ---
 
 ### 📫 **Let's Connect!**  
-- 📧 **Email**: your.email@example.com  
-- 💼 **LinkedIn**: [Your Name](https://linkedin.com/in/yourprofile)  
-- 🐦 **Twitter**: [@yourhandle](https://twitter.com/yourhandle)  
+- 📧 **Email**: samparkerworld@gmail.com  
+- 💼 **LinkedIn**: [MD Samir](https://in.linkedin.com/in/samparkerworld)  
 
 ⭐ **Fun Fact**: I automate my life with Node.js scripts!  
