@@ -1,49 +1,142 @@
-# 👋 Hi, I'm MD Samir  
-**MERN Stack | Next.js | Full-Stack Developer**  
+<div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=flat)](https://samparker-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin)](https://in.linkedin.com/in/samparkerworld)
+# 👋 Hi, I'm MD Samir
+
+### 💻 Full-Stack Developer &nbsp;|&nbsp; 🤖 AI & RAG &nbsp;|&nbsp; 🏗️ System Design &nbsp;|&nbsp; 🎨 UI/UX
+
+```console
+samir@github:~$ whoami
+md-samir, full-stack developer
+
+samir@github:~$ cat stack.txt
+MERN · Next.js · Python · FastAPI · PostgreSQL · AWS
+
+samir@github:~$ ./automate-my-life.js
+✓ done. what should we build next?
+```
+
+🌐 [**Portfolio**](https://samparker-portfolio.vercel.app/) &nbsp;•&nbsp; 💼 [**LinkedIn**](https://in.linkedin.com/in/samparkerworld) &nbsp;•&nbsp; 📧 [**Email**](mailto:samparkerworld@gmail.com)
+
+</div>
+
+## 🟢 `GET /about`
+
+```json
+{
+  "name": "MD Samir",
+  "role": "Full-Stack Developer",
+  "builds_with": ["MERN", "Next.js", "Python", "FastAPI"],
+  "data": ["MongoDB", "PostgreSQL"],
+  "exploring": ["RAG", "System Design", "UI/UX"],
+  "superpower": "I automate my life with Node.js scripts!"
+}
+```
+
+## 📦 `GET /stack`
+
+<div align="center">
+
+#### 🎨 Frontend
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="48" height="48" alt="React" title="React" />&nbsp;&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/white" /><img src="https://cdn.simpleicons.org/nextdotjs/black" width="48" height="48" alt="Next.js" title="Next.js" /></picture>&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg" width="48" height="48" alt="Redux" title="Redux" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
+</p>
+
+#### ⚙️ Backend
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js" title="Node.js" />&nbsp;&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/express/white" /><img src="https://cdn.simpleicons.org/express/black" width="48" height="48" alt="Express" title="Express" /></picture>&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="48" height="48" alt="FastAPI" title="FastAPI" />
+</p>
+
+#### 🗄️ Databases
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="48" height="48" alt="MongoDB" title="MongoDB" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" />
+</p>
+
+#### ☁️ Cloud & DevOps
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" width="48" height="48" alt="AWS" title="AWS" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="48" height="48" alt="Docker" title="Docker" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="48" height="48" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white" /><img src="https://cdn.simpleicons.org/github/black" width="48" height="48" alt="GitHub" title="GitHub" /></picture>
+</p>
+
+#### ✨ Design
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="48" height="48" alt="Figma" title="Figma" />
+</p>
+
+#### 🧩 Also Working With
+
+🔎 **RAG** &nbsp;•&nbsp; 🏗️ **System Design** &nbsp;•&nbsp; 🎨 **UI/UX**
+
+</div>
 
 ---
 
-### 🛠️ **Tech Stack**  
-#### **Frontend**  
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwind-css)
+## 🧠 `POST /ask`
 
-#### **Backend**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb)
+```mermaid
+flowchart LR
+    Q([💬 Question]) --> N[Next.js] --> F[FastAPI] --> P[(PostgreSQL<br/>vector search)] --> L{{LLM}} --> A([✅ Grounded answer])
+    D[/📄 Documents/] --> E[Chunk + Embed] --> P
+    classDef ai fill:#8957e5,stroke:#d2a8ff,color:#fff
+    classDef data fill:#1f6feb,stroke:#79c0ff,color:#fff
+    class L,E ai
+    class P data
+```
 
-#### **Tools & DevOps**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws)
+## 🎮 Choose Your Quest
 
---- 
+<details>
+<summary><b>🤖 &nbsp;I want an AI feature</b></summary>
+<br/>
+
+Answers grounded in your own documents: <b>RAG</b> + <b>FastAPI</b> + <b>PostgreSQL</b>.
+</details>
+
+<details>
+<summary><b>🌐 &nbsp;I want a web app</b></summary>
+<br/>
+
+From database to deployment: <b>Next.js</b>, <b>Node.js</b>, <b>MongoDB</b>, <b>Docker</b> and <b>AWS</b>.
+</details>
+
+<details>
+<summary><b>🏗️ &nbsp;I want it to scale</b></summary>
+<br/>
+
+<b>System design</b> first: caching, queues, load balancing and clean data models.
+</details>
+
+<details>
+<summary><b>🎨 &nbsp;I want it to feel good</b></summary>
+<br/>
+
+<b>UI/UX</b> that is clean, responsive and accessible.
+</details>
+
+## 📊 `GET /stats`
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 ---
 
-### 📊 **GitHub Stats**  
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical&hide_border=true)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=radical&hide_border=true)  
+### `201 Created` — let's build something together
 
----
+📧 **samparkerworld@gmail.com**
 
-### 🔥 **Recent Activity**  
-<!--START_SECTION:activity-->  
-1. 🎉 Merged PR [#42](https://github.com/yourusername/repo/pull/42) in `yourusername/repo`  
-2. 🚀 Deployed [Next.js Blog](https://yourblog.com)  
-3. 💻 Started new project: **AI Chatbot with MERN**  
-<!--END_SECTION:activity-->  
-
----
-
-### 📫 **Let's Connect!**  
-- 📧 **Email**: samparkerworld@gmail.com  
-- 💼 **LinkedIn**: [MD Samir](https://in.linkedin.com/in/samparkerworld)  
-
-⭐ **Fun Fact**: I automate my life with Node.js scripts!  
+</div>
