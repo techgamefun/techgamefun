@@ -1,4 +1,4 @@
-# 👋 Hi, I'm [Your Name]  
+# 👋 Hi, I'm MD Samir  
 **MERN Stack | Next.js | Full-Stack Developer**  
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=flat)](https://yourportfolio.com)
